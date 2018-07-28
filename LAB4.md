@@ -78,36 +78,69 @@ Tensor board graphs
 
 Loading parameters/ Hyper parameters to the input
 
+![](https://github.com/vp5dt/ICP_Assignment_python/blob/master/LAB4/Documentation/8.png)
+
 Parameters to the data
+
+![](https://github.com/vp5dt/ICP_Assignment_python/blob/master/LAB4/Documentation/9.png)
 
 Train the model
 
+![](https://github.com/vp5dt/ICP_Assignment_python/blob/master/LAB4/Documentation/10.png)
+
 Passing variables to RNN model:
+
+![](https://github.com/vp5dt/ICP_Assignment_python/blob/master/LAB4/Documentation/11.png)
 
 Output screenshots:
 
+![](https://github.com/vp5dt/ICP_Assignment_python/blob/master/LAB4/Documentation/12.png)
+
 Tensor board screenshots:
+
+![](https://github.com/vp5dt/ICP_Assignment_python/blob/master/LAB4/Documentation/13.png)
+
+![](https://github.com/vp5dt/ICP_Assignment_python/blob/master/LAB4/Documentation/14.png)
 
 ### Approaches for CNN Image Classification:
 
 Downloading CIFAR data and initializing the parameters:
 
+![](https://github.com/vp5dt/ICP_Assignment_python/blob/master/LAB4/Documentation/15.png)
+
+![](https://github.com/vp5dt/ICP_Assignment_python/blob/master/LAB4/Documentation/16.png)
+
+![](https://github.com/vp5dt/ICP_Assignment_python/blob/master/LAB4/Documentation/17.png)
+
 Loading the data to the variables:
+
+![](https://github.com/vp5dt/ICP_Assignment_python/blob/master/LAB4/Documentation/18.png)
 
 Train the data:
 
+![](https://github.com/vp5dt/ICP_Assignment_python/blob/master/LAB4/Documentation/19.png)
+
 Output screenshots:
 
+![](https://github.com/vp5dt/ICP_Assignment_python/blob/master/LAB4/Documentation/20.png)
+
 Tensor Board Graphs:
+
+![](https://github.com/vp5dt/ICP_Assignment_python/blob/master/LAB4/Documentation/21.png)
 
 
 5. ## Conclusion
 
 When compared text analysis with RNN and CNN, CNN gives the better results. CNN text classification is more accurate than the RNN because RNN can be used for the sequential data for more accurate results. CNN is used for sentimental data weather to find negative and positive words and featuring among them.
 
+
 * Results for CNN:
 
+![](https://github.com/vp5dt/ICP_Assignment_python/blob/master/LAB4/Documentation/22.png)
+
 * Results for RNN:
+
+![](https://github.com/vp5dt/ICP_Assignment_python/blob/master/LAB4/Documentation/23.png)
 
 6. ## References
 
