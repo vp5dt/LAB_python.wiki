@@ -50,17 +50,29 @@ The Objectives in this lab assignment are:
 
 Initializing the Hyper parameters.
 
-
+![](https://github.com/vp5dt/ICP_Assignment_python/blob/master/LAB4/Documentation/1.png)
 
 Loading data
 
+![](https://github.com/vp5dt/ICP_Assignment_python/blob/master/LAB4/Documentation/2.png)
+
 Training data
+
+![](https://github.com/vp5dt/ICP_Assignment_python/blob/master/LAB4/Documentation/3.png)
 
 Output Directory
 
+![](https://github.com/vp5dt/ICP_Assignment_python/blob/master/LAB4/Documentation/4.png)
+
 Output screenshots
 
+![](https://github.com/vp5dt/ICP_Assignment_python/blob/master/LAB4/Documentation/5.png)
+
 Tensor board graphs
+
+![](https://github.com/vp5dt/ICP_Assignment_python/blob/master/LAB4/Documentation/6.png)
+
+![](https://github.com/vp5dt/ICP_Assignment_python/blob/master/LAB4/Documentation/7.png)
 
 ### Approaches for RNN:
 
